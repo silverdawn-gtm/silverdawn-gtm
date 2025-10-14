@@ -1,7 +1,8 @@
 
 # 👋 Hey there, I'm Goutham Krishna K S
 
-🎓 Final-year Artificial Intelligence & Machine Learning student at **Vidya Academy of Science and Technology**, Thrissur, Kerala.  
+🎓 Final-year Artificial Intelligence & Machine Learning student.
+
 💡 Aspiring to become a versatile developer building intelligent, data-driven systems that solve real-world challenges.  
 
 ---
